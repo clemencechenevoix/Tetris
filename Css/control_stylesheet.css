@@ -1,0 +1,24 @@
+body {
+    padding-top: 1%;
+    background: #9D79BC;
+    text-align: center;
+    background-image: url("./Images/gradient_1500_1000.png");
+}
+
+#table_head {
+    background-color: #A14DA0;
+}
+
+table{
+    justify-self: center;
+    table-layout: fixed;
+    width: 75%;
+    border-collapse: collapse;
+    border: 3px solid #7E1F86;
+}
+
+th,td {
+    border-collapse: collapse;
+    border: 3px solid #7E1F86;
+    padding: 20px;
+}
